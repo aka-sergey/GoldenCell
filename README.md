@@ -1,4 +1,4 @@
-# Golden Cell — Interactive Atlas v0.6.3
+# Golden Cell · Interactive Atlas v0.7
 
 [Русский](https://aka-sergey.github.io/GoldenCell/?lang=ru) · [English](https://aka-sergey.github.io/GoldenCell/?lang=en) · [한국어](https://aka-sergey.github.io/GoldenCell/?lang=ko)
 
